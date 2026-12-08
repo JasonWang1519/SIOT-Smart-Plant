@@ -1,7 +1,7 @@
 # SIOT-Smart-Plant
 DESE71003 – Sensing and Internet of Things
 Imperial College London | Dyson School of Design Engineering
-Author: Kerry Wang
+Kerry,Chengliang Wang
 
 Project Overview
 
