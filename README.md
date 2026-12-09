@@ -8,6 +8,7 @@ Project Overview
 An IoT system for autonomous watering and environmental monitoring of indoor herbs. The system uses an ESP32-S3 to monitor soil conditions, temperature, humidity and illuminance, automatically water a mint plant and upload measurements to ThingSpeak for remote monitoring.
 
 RAW Data from thingspeak: feeds (21).csv
+
 Dataset Fields
 
 - Field 1: Air temperature (°C)
