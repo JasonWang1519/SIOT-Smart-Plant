@@ -26,4 +26,4 @@ Graphical representation of collected data:
 - [Environmental and soil measurements](Graphs/ADC%2C%20Temperature%2C%20Humidity%20%26%20Illuminance%20plots.png)
 - [Controller telemetry](Graphs/Controller%20Telemetry%20plots.png)
 
-Graphs were generated with assistance from ChatGPT using feeds(21).CSV.
+The supplementary data visualisations were generated with assistance from ChatGPT using the original experimental dataset (feeds (21).csv).
