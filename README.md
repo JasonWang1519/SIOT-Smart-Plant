@@ -1,6 +1,6 @@
 # SIOT-Smart-Plant
 DESE71003 – Sensing and Internet of Things
-Imperial College London | Dyson School of Design Engineering
+
 Kerry, Chengliang Wang
 
 Project Overview
@@ -17,5 +17,3 @@ Dataset Fields
 - Field 6: Wi-Fi signal strength (dBm)
 - Field 7: Device uptime (s)
 - Field 8: System status code
-
-Demonstration video is also attached as a backup in case it is not viewable on youtube.
