@@ -20,6 +20,21 @@ Dataset Fields
 - Field 7: Device uptime (s)
 - Field 8: System status code
 
+Gen 2 Status Codes (Field 8)
+
+| Code | Meaning |
+|---|---|
+| 0 | Normal operation |
+| 1 | Insufficient soil response |
+| 2 | Invalid soil reading |
+| 4 | Restart during an unfinished watering session |
+| 5 | Persistent storage error |
+| 6 | Automatic watering paused |
+| 7 | Clock unavailable |
+| 8 | Six doses without reaching the target |
+| 9 | Unable to continue an open session |
+| 10 | Cooldown between watering sessions |
+
 Graphical representation of collected data:
 
 - [90-hour automatic watering test](Graphs/90%20Hour%20Automatic%20test%20plot.png)
