@@ -20,6 +20,9 @@ Dataset Fields
 - Field 8: System status code
 
 Graphical representation of collected data:
-Controller Telemetry plots
-ADC, Temperature, Humidity & Illuminance plots
-90 Hour Automatic test plot
+
+- [90-hour automatic watering test](Graphs/90%20Hour%20Automatic%20test%20plot.png)
+- [Environmental and soil measurements](Graphs/ADC%2C%20Temperature%2C%20Humidity%20%26%20Illuminance%20plots.png)
+- [Controller telemetry](Graphs/Controller%20Telemetry%20plots.png)
+
+Graphs were generated with assistance from ChatGPT using feeds(21).CSV.
